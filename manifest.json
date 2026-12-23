@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "WordCount Buddy",
+  "version": "1.0.0",
+  "description": "Count words in selected webpage text.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+    
